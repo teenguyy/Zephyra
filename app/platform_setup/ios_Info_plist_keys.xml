@@ -1,0 +1,7 @@
+<!--
+  Paste these lines into ios/Runner/Info.plist, inside the top-level <dict> ... </dict>.
+-->
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>ZEPHYRA uses Bluetooth to read air-quality data from your sensor pod and pendant.</string>
+<key>NSBluetoothPeripheralUsageDescription</key>
+<string>ZEPHYRA uses Bluetooth to connect to your sensor pod and pendant.</string>
